@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ridgewell Supply Co., LLC | Performance Marketing & Revenue Share Agency</title>
+  <meta name="description" content="Ridgewell Supply Co., LLC is a premier performance marketing agency specializing in custom projects and commission-in-sales-revenue generated models for high-growth brands.">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Light Background -->
+  <div class="ambient-bg">
+    <div class="ambient-glow-1"></div>
+    <div class="ambient-glow-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <img src="logo.png" alt="Ridgewell Supply Co. Logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#model">Agency Model</a></li>
+        <li><a href="#calculator">Revenue Calculator</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#reviews">Case Studies</a></li>
+        <li><a href="javascript:void(0)" onclick="openLegalModal('terms')">Legal & Rules</a></li>
+        <li><a href="#contact" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Strategy Call</a></li>
+      </ul>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse"></span> Performance & Commission-Based Scaling
+        </div>
+        <h1 class="hero-title">
+          We Don't Sell Agency Retainers.<br>
+          We Scale Brands on <span class="highlight">Sales Revenue Commission</span>.
+        </h1>
+        <p class="hero-subtitle">
+          Ridgewell Supply Co. partners with ambitious brands to drive aggressive top-line growth. 
+          Through custom growth projects and sales revenue generated commission models, our success is 100% tied to yours.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fa-solid fa-rocket"></i> Partner With Us
+          </a>
+          <a href="#calculator" class="btn btn-secondary">
+            <i class="fa-solid fa-calculator"></i> Calculate Revenue Share
+          </a>
+        </div>
+
+        <!-- Hero Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" id="stat1">$48.5M+</div>
+            <div class="stat-label">Client Revenue Generated</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="stat2">4.35x</div>
+            <div class="stat-label">Average Paid Media ROAS</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="stat3">94.8%</div>
+            <div class="stat-label">Client Partner Retention</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="stat4">$0</div>
+            <div class="stat-label">Risk on Commission Deals</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agency Model Section (Wayfare & Wersus Style) -->
+  <section class="section" id="model">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-handshake"></i> How We Partner</div>
+        <h2 class="section-title">Built For Results, <span>Not Retainers</span></h2>
+        <p class="section-desc">
+          Traditional marketing agencies charge high monthly fees regardless of your sales. 
+          At Ridgewell Supply Co., we align our incentives directly with your revenue metrics.
+        </p>
+      </div>
+
+      <div class="model-grid">
+        <!-- Traditional Agency -->
+        <div class="model-card reveal reveal-delay-1">
+          <h3 class="model-title">Traditional Marketing Agency</h3>
+          <p class="model-subtitle">High fixed fees with zero accountability for generated sales revenue.</p>
+          <ul class="model-list">
+            <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> $10k–$25k/month fixed retainers regardless of sales outcome</li>
+            <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> Long-term binding contracts with lock-in clauses</li>
+            <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> Focus on vanity metrics (impressions, clicks, engagements)</li>
+            <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> Junior account managers executing templated campaigns</li>
+          </ul>
+        </div>
+
+        <!-- Ridgewell Model -->
+        <div class="model-card featured reveal reveal-delay-2">
+          <div class="model-card-badge">The Ridgewell Standard</div>
+          <h3 class="model-title">Commission & Performance Hybrid</h3>
+          <p class="model-subtitle">We invest our resources into your funnels and earn a commission on generated revenue.</p>
+          <ul class="model-list">
+            <li><i class="fa-solid fa-check"></i> <strong>Commission in Sales Revenue:</strong> We earn a percentage of net sales generated by our campaigns.</li>
+            <li><i class="fa-solid fa-check"></i> <strong>Custom Growth Projects:</strong> Dedicated sprint builds for new product launches, redesigns, and funnels.</li>
+            <li><i class="fa-solid fa-check"></i> <strong>Zero Risk Alignment:</strong> We only win when your store or business scales profitably.</li>
+            <li><i class="fa-solid fa-check"></i> <strong>Full Attribution Enforcement:</strong> Transparent tracking & real-time analytics portal.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Revenue Calculator -->
+  <section class="section" id="calculator">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-chart-line"></i> Revenue Share Estimator</div>
+        <h2 class="section-title">See Your Projected Growth & <span>Commission Tier</span></h2>
+        <p class="section-desc">
+          Adjust your current monthly revenue to see how our performance model accelerates your revenue while keeping performance risk zero.
+        </p>
+      </div>
+
+      <div class="calculator-box reveal reveal-delay-1">
+        <div class="calc-controls">
+          <div class="range-group">
+            <div class="range-header">
+              <span class="range-label">Current Monthly Revenue</span>
+              <span class="range-val" id="revVal">$100,000</span>
+            </div>
+            <input type="range" id="revRange" min="20000" max="1000000" step="10000" value="100000">
+          </div>
+
+          <div class="range-group">
+            <div class="range-header">
+              <span class="range-label">Projected Sales Increase</span>
+              <span class="range-val" id="growthVal">+80%</span>
+            </div>
+            <input type="range" id="growthRange" min="20" max="250" step="10" value="80">
+          </div>
+        </div>
+
+        <div class="calc-results">
+          <div class="result-heading">Projected Monthly Revenue</div>
+          <div class="result-amount" id="projRev">$180,000</div>
+          
+          <div class="result-breakdown">
+            <div class="breakdown-item">
+              <div class="b-val" id="netProfitAdd">+$80,000</div>
+              <div class="b-lbl">New Generated Revenue</div>
+            </div>
+            <div class="breakdown-item">
+              <div class="b-val" id="commTier">12% Commission</div>
+              <div class="b-lbl">Performance Tier Rate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-layer-group"></i> Core Capabilities</div>
+        <h2 class="section-title">Full-Stack Growth <span>Execution</span></h2>
+        <p class="section-desc">
+          From custom development sprints to multi-channel ad scaling, we deploy top-tier strategy across every growth touchpoint.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3 class="service-title">Paid Acquisition Scaling</h3>
+          <p class="service-desc">
+            High-ROAS campaign architecture across Meta, TikTok, Google Ads, and YouTube. Engineered specifically to drive direct-response sales.
+          </p>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon"><i class="fa-solid fa-diagram-project"></i></div>
+          <h3 class="service-title">Funnel Engineering & CRO</h3>
+          <p class="service-desc">
+            Custom high-converting landing pages, advertorials, and checkout flows optimized to maximize Average Order Value (AOV) and conversion rate.
+          </p>
+        </div>
+
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3 class="service-title">Sales Revenue Attribution</h3>
+          <p class="service-desc">
+            Server-side pixel tracking, first-party data capture, and transparent dashboard integrations for 100% accurate commission reporting.
+          </p>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon"><i class="fa-solid fa-repeat"></i></div>
+          <h3 class="service-title">LTV & Retention Marketing</h3>
+          <p class="service-desc">
+            Automated SMS and email lifecycle flows (Klaviyo) designed to convert one-time buyers into repeat high-value recurring customers.
+          </p>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 class="service-title">High-Velocity Creative Studio</h3>
+          <p class="service-desc">
+            In-house UGC creation, dynamic video ads, static hooks, and copy iterations tested weekly to combat ad fatigue and scale spend.
+          </p>
+        </div>
+
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+          <h3 class="service-title">Custom Growth Sprints</h3>
+          <p class="service-desc">
+            Specialized project engagements for enterprise clients requiring bespoke software integrations, brand revamps, or launch campaigns.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Case Studies & Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-comments"></i> Verified Partner Feedback</div>
+        <h2 class="section-title">What Our <span>Growth Partners Say</span></h2>
+        <p class="section-desc">
+          Real feedback from founders and marketing executives scaling on our revenue commission framework.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card reveal reveal-delay-1">
+          <div>
+            <div class="review-header">
+              <div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80');"></div>
+              <div class="reviewer-info">
+                <h4>Marcus Vance</h4>
+                <p>Founder, Optima eCommerce</p>
+              </div>
+            </div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Switching to Ridgewell's commission-on-sales model was the best decision we made in 2025. They took our brand from $120k/mo to over $450k/mo in under 5 months. Zero retainer risk!"
+            </p>
+          </div>
+          <div class="review-metric"><i class="fa-solid fa-arrow-trend-up"></i> +275% Monthly Revenue Growth</div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card reveal reveal-delay-2">
+          <div>
+            <div class="review-header">
+              <div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80');"></div>
+              <div class="reviewer-info">
+                <h4>Elena Rostova</h4>
+                <p>CMO, Veloce Fitness Equipment</p>
+              </div>
+            </div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Their funnel architecture and custom ad creative engine are unmatched. Ridgewell Supply Co. operates like an internal growth team with complete skin in the game."
+            </p>
+          </div>
+          <div class="review-metric"><i class="fa-solid fa-chart-line"></i> 5.1x Blended ROAS Achieved</div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card reveal reveal-delay-3">
+          <div>
+            <div class="review-header">
+              <div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80');"></div>
+              <div class="reviewer-info">
+                <h4>David Sterling</h4>
+                <p>Managing Director, Apex Capital Brands</p>
+              </div>
+            </div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Transparent reporting, flawless legal enforcement structure, and consistent sales generation. They earned every penny of their sales revenue commission."
+            </p>
+          </div>
+          <div class="review-metric"><i class="fa-solid fa-sack-dollar"></i> $1.8M New Sales Generated</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Application Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-tag"><i class="fa-solid fa-envelope"></i> Partner Application</div>
+        <h2 class="section-title">Apply For A <span>Performance Partnership</span></h2>
+        <p class="section-desc">
+          We limit our commission partnerships to 4 new brands per quarter to maintain maximum execution quality.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card reveal reveal-delay-1">
+          <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 1.5rem;">Corporate Details</h3>
+          
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-building"></i></div>
+            <div class="info-details">
+              <h4>Entity Name</h4>
+              <p>Ridgewell Supply Co., LLC</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-id-card"></i></div>
+            <div class="info-details">
+              <h4>EIN (Tax ID)</h4>
+              <p>35-2900976</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="info-details">
+              <h4>Headquarters Address</h4>
+              <p>1908 Thomes Ave STE 12130<br>Cheyenne, WY 82001</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="info-details">
+              <h4>Official Email</h4>
+              <p><a href="mailto:ceo@ridgewellsupplycollc.com">ceo@ridgewellsupplycollc.com</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="info-details">
+              <h4>Direct Phone</h4>
+              <p><a href="tel:+13074106056">+1 307 410 6056</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Card -->
+        <div class="contact-form-card reveal reveal-delay-2">
+          <form id="partnerForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label">Company Email</label>
+              <input type="email" class="form-control" placeholder="sarah@yourbrand.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Website / Store URL</label>
+              <input type="url" class="form-control" placeholder="https://yourbrand.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Preferred Partnership Model</label>
+              <select class="form-control">
+                <option value="commission">Sales Revenue Commission Basis (Performance Only)</option>
+                <option value="custom">Custom Project Build (Sprint Engagements)</option>
+                <option value="hybrid">Hybrid (Custom Build + Commission)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Current Monthly Revenue</label>
+              <select class="form-control">
+                <option value="20k-50k">$20,000 – $50,000 / month</option>
+                <option value="50k-100k">$50,000 – $100,000 / month</option>
+                <option value="100k-500k">$100,000 – $500,000 / month</option>
+                <option value="500k+">$500,000+ / month</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Tell Us About Your Growth Goals</label>
+              <textarea class="form-control" placeholder="Describe your primary bottlenecks, target channels, or campaign requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> Submit Strategy Application
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">
+            <img src="logo.png" alt="Ridgewell Supply Co. Logo">
+          </a>
+          <p>
+            Ridgewell Supply Co., LLC is a specialized marketing agency driving performance scaling, sales revenue commission partnerships, and custom growth builds for global brands.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#model">Agency Model</a></li>
+            <li><a href="#calculator">Revenue Share Calculator</a></li>
+            <li><a href="#services">Growth Services</a></li>
+            <li><a href="#reviews">Verified Feedback</a></li>
+            <li><a href="#contact">Partner Application</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal & Rules</h4>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)" onclick="openLegalModal('terms')">Terms of Service</a></li>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('privacy')">Privacy Policy</a></li>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('enforcement')">Revenue Enforcement Guidelines</a></li>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('notice')">Legal Notice & Registration</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact & Verification</h4>
+          <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.6; margin-bottom: 1rem;">
+            <strong>Ridgewell Supply Co., LLC</strong><br>
+            1908 Thomes Ave STE 12130<br>
+            Cheyenne, WY, 82001<br>
+            EIN: 35-2900976
+          </p>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">
+            <strong>Email:</strong> <a href="mailto:ceo@ridgewellsupplycollc.com" style="color: var(--accent-cyan);">ceo@ridgewellsupplycollc.com</a><br>
+            <strong>Phone:</strong> +1 307 410 6056
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Ridgewell Supply Co., LLC. All Rights Reserved.</div>
+        <div>Official Domain: <a href="https://ridgewellsupplycollc.com" target="_blank" style="color: var(--accent-cyan); text-decoration: none;">ridgewellsupplycollc.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Legal Modal Drawer System (Faro-Enforcement Inspired Rules) -->
+  <div class="modal-backdrop" id="legalModalBackdrop" onclick="closeModalOnBackdrop(event)">
+    <div class="legal-modal">
+      <div class="modal-header">
+        <div class="modal-tabs">
+          <button class="modal-tab-btn active" onclick="switchLegalTab('terms')">Terms of Service</button>
+          <button class="modal-tab-btn" onclick="switchLegalTab('privacy')">Privacy Policy</button>
+          <button class="modal-tab-btn" onclick="switchLegalTab('enforcement')">Revenue Enforcement & Rules</button>
+          <button class="modal-tab-btn" onclick="switchLegalTab('notice')">Legal Notice</button>
+        </div>
+        <button class="modal-close" onclick="closeLegalModal()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Terms of Service -->
+        <div class="legal-section active" id="legal-terms">
+          <h2>Terms of Service & Agency Agreement</h2>
+          <p><strong>Effective Date:</strong> January 1, 2026</p>
+          <p>
+            Welcome to <strong>Ridgewell Supply Co., LLC</strong> ("Company", "Agency", "We", "Us"). By accessing our services, participating in our commission-in-sales-revenue agreements, or engaging us for custom marketing projects via our official domain <em>ridgewellsupplycollc.com</em>, you agree to be legally bound by these Terms of Service.
+          </p>
+
+          <h3>1. Scope of Services & Models</h3>
+          <p>
+            Ridgewell Supply Co., LLC provides growth marketing services under two primary execution models:
+          </p>
+          <ul>
+            <li><strong>Commission in Sales Revenue Generated:</strong> Performance-based marketing where Agency compensation is directly tied as a contractually specified percentage of net sales generated through Agency-managed channels and funnels.</li>
+            <li><strong>Custom Project Engagements:</strong> Fixed-fee or milestone-based sprint projects for custom website builds, funnel architectures, and media production.</li>
+          </ul>
+
+          <div class="legal-box">
+            <strong>Key Obligation:</strong> Under performance commission agreements, the client agrees to provide transparent, unedited access to analytics, ad managers, and payment processors to calculate sales revenue generated accurately.
+          </div>
+
+          <h3>2. Payment Terms & Settlement Cycles</h3>
+          <p>
+            Commission disbursements are calculated on bi-weekly or monthly settlement cycles based on verified attribution metrics. Invoices or auto-settlement debits must be satisfied within 5 business days of cycle closing.
+          </p>
+
+          <h3>3. Intellectual Property Rights</h3>
+          <p>
+            All custom graphics, ad creatives, copy assets, and landing page code developed during a custom project remain the property of the client upon full settlement of contract fees. Proprietary tracking scripts and internal optimization algorithms remain the intellectual property of Ridgewell Supply Co., LLC.
+          </p>
+        </div>
+
+        <!-- Privacy Policy -->
+        <div class="legal-section" id="legal-privacy">
+          <h2>Privacy & Data Protection Policy</h2>
+          <p>
+            Ridgewell Supply Co., LLC is committed to protecting consumer and corporate partner privacy in accordance with applicable US state laws (including Wyoming privacy provisions), CCPA, and global GDPR guidelines.
+          </p>
+
+          <h3>1. Data We Collect</h3>
+          <p>
+            We collect personal and corporate identification data submitted via partner applications (names, corporate email addresses, phone numbers, domain URLs, monthly revenue metrics) and first-party cookie tracking data collected through campaign pixels.
+          </p>
+
+          <h3>2. Use of Collected Information</h3>
+          <p>
+            Information collected is strictly utilized to evaluate agency partnerships, execute media campaigns, optimize funnel conversion rates, and satisfy legal accounting requirements. <strong>We never sell or rent client or customer data to third-party data brokers.</strong>
+          </p>
+
+          <h3>3. Data Security & Storage</h3>
+          <p>
+            All partner communication and attribution data are encrypted in transit (TLS 1.3) and stored in secured cloud environments compliant with SOC 2 Type II standards.
+          </p>
+        </div>
+
+        <!-- Revenue Enforcement Rules (Faro-Enforcement Standard) -->
+        <div class="legal-section" id="legal-enforcement">
+          <h2>Revenue Share & Enforcement Guidelines</h2>
+          <p><em>Adapted from Faro-Enforcement Standards for Performance Agencies.</em></p>
+
+          <p>
+            To maintain fairness, integrity, and operational clarity across performance marketing partnerships, Ridgewell Supply Co., LLC enforces strict revenue attribution and legal compliance guidelines.
+          </p>
+
+          <h3>1. Sales Revenue Attribution Rules</h3>
+          <p>
+            Sales revenue generated shall include all gross sales net of direct customer refunds, chargebacks, and legitimate tax duties, originating from:
+          </p>
+          <ul>
+            <li>Direct clicks on Agency-managed ad accounts (Meta, Google, TikTok, YouTube).</li>
+            <li>Conversions registered via first-party attribution server pixels deployed by Agency.</li>
+            <li>Custom discount codes or dedicated landing page funnels assigned to Agency campaigns.</li>
+          </ul>
+
+          <div class="legal-box">
+            <strong>Audit & Verification Rights:</strong> Agency reserves the right to conduct independent third-party attribution audits of client sales logs in the event of reporting discrepancies exceeding 5%.
+          </div>
+
+          <h3>2. Default & Legal Remedies</h3>
+          <p>
+            Failure by a partner brand to remit earned sales revenue commissions within the designated settlement timeframe constitutes a default. Defaulting accounts are subject to immediate pause of media scaling campaigns, immediate acceleration of unpaid commission fees, interest accruing at 1.5% per month, and recovery action under Wyoming jurisdiction.
+          </p>
+        </div>
+
+        <!-- Legal Notice -->
+        <div class="legal-section" id="legal-notice">
+          <h2>Legal Notice & Corporate Identity</h2>
+          <p>
+            This website and all associated services are operated and owned by:
+          </p>
+          <div class="legal-box">
+            <p><strong>Company Legal Name:</strong> Ridgewell Supply Co., LLC</p>
+            <p><strong>State of Incorporation:</strong> Wyoming, USA</p>
+            <p><strong>Employer Identification Number (EIN):</strong> 35-2900976</p>
+            <p><strong>Registered Address:</strong> 1908 Thomes Ave STE 12130, Cheyenne, WY, 82001</p>
+            <p><strong>Official Email:</strong> ceo@ridgewellsupplycollc.com</p>
+            <p><strong>Direct Phone:</strong> +1 307 410 6056</p>
+            <p><strong>Official Domain:</strong> ridgewellsupplycollc.com</p>
+          </div>
+
+          <h3>Jurisdiction & Governing Law</h3>
+          <p>
+            These legal notices and all contractual disputes arising under our agency agreements shall be governed by and construed in accordance with the laws of the State of Wyoming, United States, without regard to its conflict of law principles.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-msg" id="toast">
+    <i class="fa-solid fa-circle-check"></i> Application submitted successfully! Our team will contact you shortly.
+  </div>
+
+  <!-- Main JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
