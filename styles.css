@@ -268,12 +268,42 @@ body {
 }
 
 .brand-logo img {
-  height: 38px;
+  height: 40px;
   width: auto;
   object-fit: contain;
   background: #ffffff;
-  padding: 4px 10px;
+  padding: 5px 12px;
   border-radius: var(--radius-sm);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: block;
+}
+
+.brand-svg-fallback {
+  align-items: center;
+  gap: 0.6rem;
+  background: #ffffff;
+  padding: 5px 14px;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.brand-title-text {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: #07090e;
+  line-height: 1.1;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title-text span {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #475569;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
 .nav-links {
